@@ -1,0 +1,413 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": true,
+						"internalType": "uint256",
+						"name": "certificadoId",
+						"type": "uint256"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "nombreEstudiante",
+						"type": "string"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "hashSHA256",
+						"type": "string"
+					},
+					{
+						"indexed": false,
+						"internalType": "address",
+						"name": "walletEmisor",
+						"type": "address"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "txHash",
+						"type": "string"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "ipfsCID",
+						"type": "string"
+					}
+				],
+				"name": "CertificadoRegistrado",
+				"type": "event"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"name": "certificadosPorId",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "id",
+						"type": "uint256"
+					},
+					{
+						"internalType": "string",
+						"name": "nombreEstudiante",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "dniEstudiante",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "carrera",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "institucion",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "fechaEmision",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "archivoTipo",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "archivoNombre",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "ipfsCID",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "ipfsURL",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "hashSHA256",
+						"type": "string"
+					},
+					{
+						"internalType": "address",
+						"name": "walletEmisor",
+						"type": "address"
+					},
+					{
+						"internalType": "string",
+						"name": "txHash",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "fechaRegistro",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"name": "hashExistente",
+				"outputs": [
+					{
+						"internalType": "bool",
+						"name": "",
+						"type": "bool"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"name": "hashToCertificadoId",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "hashSHA256",
+						"type": "string"
+					}
+				],
+				"name": "obtenerCertificadoPorHash",
+				"outputs": [
+					{
+						"components": [
+							{
+								"internalType": "uint256",
+								"name": "id",
+								"type": "uint256"
+							},
+							{
+								"internalType": "string",
+								"name": "nombreEstudiante",
+								"type": "string"
+							},
+							{
+								"internalType": "string",
+								"name": "dniEstudiante",
+								"type": "string"
+							},
+							{
+								"internalType": "string",
+								"name": "carrera",
+								"type": "string"
+							},
+							{
+								"internalType": "string",
+								"name": "institucion",
+								"type": "string"
+							},
+							{
+								"internalType": "string",
+								"name": "fechaEmision",
+								"type": "string"
+							},
+							{
+								"internalType": "string",
+								"name": "archivoTipo",
+								"type": "string"
+							},
+							{
+								"internalType": "string",
+								"name": "archivoNombre",
+								"type": "string"
+							},
+							{
+								"internalType": "string",
+								"name": "ipfsCID",
+								"type": "string"
+							},
+							{
+								"internalType": "string",
+								"name": "ipfsURL",
+								"type": "string"
+							},
+							{
+								"internalType": "string",
+								"name": "hashSHA256",
+								"type": "string"
+							},
+							{
+								"internalType": "address",
+								"name": "walletEmisor",
+								"type": "address"
+							},
+							{
+								"internalType": "string",
+								"name": "txHash",
+								"type": "string"
+							},
+							{
+								"internalType": "uint256",
+								"name": "fechaRegistro",
+								"type": "uint256"
+							}
+						],
+						"internalType": "struct CertificadoAcademico.Certificado",
+						"name": "",
+						"type": "tuple"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "nombreEstudiante",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "dniEstudiante",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "carrera",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "institucion",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "fechaEmision",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "archivoTipo",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "archivoNombre",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "ipfsCID",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "ipfsURL",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "hashSHA256",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "txHash",
+						"type": "string"
+					}
+				],
+				"name": "registrarCertificado",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "totalCertificados",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "hashSHA256",
+						"type": "string"
+					}
+				],
+				"name": "verificarHash",
+				"outputs": [
+					{
+						"internalType": "bool",
+						"name": "existe",
+						"type": "bool"
+					},
+					{
+						"internalType": "uint256",
+						"name": "certificadoId",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {
+				"obtenerCertificadoPorHash(string)": {
+					"notice": "Devuelve todos los datos del certificado si el hash existe"
+				},
+				"registrarCertificado(string,string,string,string,string,string,string,string,string,string,string)": {
+					"notice": "Solo la institución que emite el certificado lo registra"
+				},
+				"verificarHash(string)": {
+					"notice": "Verifica si un hash existe en los certificados registrados"
+				}
+			},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/CertAcademic.sol": "CertificadoAcademico"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": true,
+			"runs": 200
+		},
+		"remappings": [],
+		"viaIR": true
+	},
+	"sources": {
+		"contracts/CertAcademic.sol": {
+			"keccak256": "0xbc45c21b7fbc8c0a8f4dffaa9a4da3150391ee58659dc4aa9d559a35fc2f5f09",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://b0203c8f41ce6d9cd244eba707fd9e28e92cd0d3f729f786b1e0646ed02d833b",
+				"dweb:/ipfs/QmY7FHxWy88a8cTyuAQe4RP5VNrEok9XhqbfYsP9XJ8jxQ"
+			]
+		}
+	},
+	"version": 1
+}

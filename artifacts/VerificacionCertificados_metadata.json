@@ -1,0 +1,220 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "hashDocumento",
+						"type": "string"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "nombreEstudiante",
+						"type": "string"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "dni",
+						"type": "string"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "curso",
+						"type": "string"
+					},
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "fechaRegistro",
+						"type": "uint256"
+					},
+					{
+						"indexed": false,
+						"internalType": "address",
+						"name": "registradoPor",
+						"type": "address"
+					}
+				],
+				"name": "CertificadoRegistrado",
+				"type": "event"
+			},
+			{
+				"inputs": [],
+				"name": "administrador",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "listarCertificados",
+				"outputs": [
+					{
+						"internalType": "string[]",
+						"name": "",
+						"type": "string[]"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_hashDocumento",
+						"type": "string"
+					}
+				],
+				"name": "obtenerCertificado",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "nombreEstudiante",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "dni",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "curso",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "fechaRegistro",
+						"type": "uint256"
+					},
+					{
+						"internalType": "address",
+						"name": "registradoPor",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_hashDocumento",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "_nombreEstudiante",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "_dni",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "_curso",
+						"type": "string"
+					}
+				],
+				"name": "registrarCertificado",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_hashDocumento",
+						"type": "string"
+					}
+				],
+				"name": "verificarCertificado",
+				"outputs": [
+					{
+						"internalType": "bool",
+						"name": "",
+						"type": "bool"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {
+				"listarCertificados()": {
+					"notice": "Listar todos los certificados registrados"
+				},
+				"obtenerCertificado(string)": {
+					"notice": "Obtener datos de un certificado"
+				},
+				"registrarCertificado(string,string,string,string)": {
+					"notice": "Registrar un nuevo certificado"
+				},
+				"verificarCertificado(string)": {
+					"notice": "Verificar si un certificado existe por hash"
+				}
+			},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/CertAcademic.sol": "VerificacionCertificados"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": true,
+			"runs": 200
+		},
+		"remappings": [],
+		"viaIR": true
+	},
+	"sources": {
+		"contracts/CertAcademic.sol": {
+			"keccak256": "0x8bc3eb3994217d7637247368065dc3a8d76572c68c4504498b8ad62eb69905d7",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://89f13a960a4485a01269feeac11718e2a5403e4e97b3f574a859393bf2dfcc64",
+				"dweb:/ipfs/QmcLS1YH1K7HvruWVvMPsTELbg8z15qrywcLLo65VUJxN6"
+			]
+		}
+	},
+	"version": 1
+}
